@@ -49,6 +49,14 @@ function Header() {
             >
               🔍 Job Search
             </NavLink>
+            <NavLink
+              to="/match"
+              className={({ isActive }) =>
+                `header__nav-link ${isActive ? 'header__nav-link--active' : ''}`
+              }
+            >
+              🤖 AI Match
+            </NavLink>
           </nav>
 
           {/* User Menu */}

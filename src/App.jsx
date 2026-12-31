@@ -19,6 +19,7 @@ import ProtectedRoute from './components/ProtectedRoute';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
 import JobSearch from './pages/JobSearch';
+import AIMatch from './pages/AIMatch';
 
 /**
  * TrackerDashboard — the main protected view.
@@ -230,6 +231,15 @@ function App() {
           element={
             <ProtectedRoute>
               <JobSearch />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/match"
+          element={
+            <ProtectedRoute>
+              <AIMatch />
             </ProtectedRoute>
           }
         />
